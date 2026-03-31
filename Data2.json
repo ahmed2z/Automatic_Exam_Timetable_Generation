@@ -1,0 +1,3950 @@
+{
+
+  
+    "Users": [
+      {
+        "Id": "200001",
+        "UserName": "user1@example.com",
+        "Email": "user1@example.com"
+      },
+      {
+        "Id": "200002",
+        "UserName": "user2@example.com",
+        "Email": "user2@example.com"
+      },
+      {
+        "Id": "200003",
+        "UserName": "user3@example.com",
+        "Email": "user3@example.com"
+      },
+      {
+        "Id": "200004",
+        "UserName": "user4@example.com",
+        "Email": "user4@example.com"
+      },
+      {
+        "Id": "200005",
+        "UserName": "user5@example.com",
+        "Email": "user5@example.com"
+      },
+      {
+        "Id": "200006",
+        "UserName": "user6@example.com",
+        "Email": "user6@example.com"
+      },
+      {
+        "Id": "200007",
+        "UserName": "user7@example.com",
+        "Email": "user7@example.com"
+      },
+      {
+        "Id": "200008",
+        "UserName": "user8@example.com",
+        "Email": "user8@example.com"
+      },
+      {
+        "Id": "200009",
+        "UserName": "user9@example.com",
+        "Email": "user9@example.com"
+      },
+      {
+        "Id": "200010",
+        "UserName": "user10@example.com",
+        "Email": "user10@example.com"
+      },
+      {
+        "Id": "200011",
+        "UserName": "user11@example.com",
+        "Email": "user11@example.com"
+      },
+      {
+        "Id": "200012",
+        "UserName": "user12@example.com",
+        "Email": "user12@example.com"
+      },
+      {
+        "Id": "200013",
+        "UserName": "user13@example.com",
+        "Email": "user13@example.com"
+      },
+      {
+        "Id": "200014",
+        "UserName": "user14@example.com",
+        "Email": "user14@example.com"
+      },
+      {
+        "Id": "200015",
+        "UserName": "user15@example.com",
+        "Email": "user15@example.com"
+      },
+      {
+        "Id": "200016",
+        "UserName": "user16@example.com",
+        "Email": "user16@example.com"
+      },
+      {
+        "Id": "200017",
+        "UserName": "user17@example.com",
+        "Email": "user17@example.com"
+      },
+      {
+        "Id": "200018",
+        "UserName": "user18@example.com",
+        "Email": "user18@example.com"
+      },
+      {
+        "Id": "200019",
+        "UserName": "user19@example.com",
+        "Email": "user19@example.com"
+      },
+      {
+        "Id": "200020",
+        "UserName": "user20@example.com",
+        "Email": "user20@example.com"
+      },
+      {
+        "Id": "200021",
+        "UserName": "user21@example.com",
+        "Email": "user21@example.com"
+      },
+      {
+        "Id": "200022",
+        "UserName": "user22@example.com",
+        "Email": "user22@example.com"
+      },
+      {
+        "Id": "200023",
+        "UserName": "user23@example.com",
+        "Email": "user23@example.com"
+      },
+      {
+        "Id": "200024",
+        "UserName": "user24@example.com",
+        "Email": "user24@example.com"
+      },
+      {
+        "Id": "200025",
+        "UserName": "user25@example.com",
+        "Email": "user25@example.com"
+      },
+      {
+        "Id": "200026",
+        "UserName": "user26@example.com",
+        "Email": "user26@example.com"
+      },
+      {
+        "Id": "200027",
+        "UserName": "user27@example.com",
+        "Email": "user27@example.com"
+      },
+      {
+        "Id": "200028",
+        "UserName": "user28@example.com",
+        "Email": "user28@example.com"
+      },
+      {
+        "Id": "200029",
+        "UserName": "user29@example.com",
+        "Email": "user29@example.com"
+      },
+      {
+        "Id": "200030",
+        "UserName": "user30@example.com",
+        "Email": "user30@example.com"
+      },
+      {
+        "Id": "200031",
+        "UserName": "user31@example.com",
+        "Email": "user31@example.com"
+      },
+      {
+        "Id": "200032",
+        "UserName": "user32@example.com",
+        "Email": "user32@example.com"
+      },
+      {
+        "Id": "200033",
+        "UserName": "user33@example.com",
+        "Email": "user33@example.com"
+      },
+      {
+        "Id": "200034",
+        "UserName": "user34@example.com",
+        "Email": "user34@example.com"
+      },
+      {
+        "Id": "200035",
+        "UserName": "user35@example.com",
+        "Email": "user35@example.com"
+      },
+      {
+        "Id": "200036",
+        "UserName": "user36@example.com",
+        "Email": "user36@example.com"
+      },
+      {
+        "Id": "200037",
+        "UserName": "user37@example.com",
+        "Email": "user37@example.com"
+      },
+      {
+        "Id": "200038",
+        "UserName": "user38@example.com",
+        "Email": "user38@example.com"
+      },
+      {
+        "Id": "200039",
+        "UserName": "user39@example.com",
+        "Email": "user39@example.com"
+      },
+      {
+        "Id": "200040",
+        "UserName": "user40@example.com",
+        "Email": "user40@example.com"
+      },
+      {
+        "Id": "200041",
+        "UserName": "user41@example.com",
+        "Email": "user41@example.com"
+      },
+      {
+        "Id": "200042",
+        "UserName": "user42@example.com",
+        "Email": "user42@example.com"
+      },
+      {
+        "Id": "200043",
+        "UserName": "user43@example.com",
+        "Email": "user43@example.com"
+      },
+      {
+        "Id": "200044",
+        "UserName": "user44@example.com",
+        "Email": "user44@example.com"
+      },
+      {
+        "Id": "200045",
+        "UserName": "user45@example.com",
+        "Email": "user45@example.com"
+      },
+      {
+        "Id": "200046",
+        "UserName": "user46@example.com",
+        "Email": "user46@example.com"
+      },
+      {
+        "Id": "200047",
+        "UserName": "user47@example.com",
+        "Email": "user47@example.com"
+      },
+      {
+        "Id": "200048",
+        "UserName": "user48@example.com",
+        "Email": "user48@example.com"
+      },
+      {
+        "Id": "200049",
+        "UserName": "user49@example.com",
+        "Email": "user49@example.com"
+      },
+      {
+        "Id": "200050",
+        "UserName": "user50@example.com",
+        "Email": "user50@example.com"
+      },
+      {
+        "Id": "200051",
+        "UserName": "user51@example.com",
+        "Email": "user51@example.com"
+      },
+      {
+        "Id": "200052",
+        "UserName": "user52@example.com",
+        "Email": "user52@example.com"
+      },
+      {
+        "Id": "200053",
+        "UserName": "user53@example.com",
+        "Email": "user53@example.com"
+      },
+      {
+        "Id": "200054",
+        "UserName": "user54@example.com",
+        "Email": "user54@example.com"
+      },
+      {
+        "Id": "200055",
+        "UserName": "user55@example.com",
+        "Email": "user55@example.com"
+      },
+      {
+        "Id": "200056",
+        "UserName": "user56@example.com",
+        "Email": "user56@example.com"
+      },
+      {
+        "Id": "200057",
+        "UserName": "user57@example.com",
+        "Email": "user57@example.com"
+      },
+      {
+        "Id": "200058",
+        "UserName": "user58@example.com",
+        "Email": "user58@example.com"
+      },
+      {
+        "Id": "200059",
+        "UserName": "user59@example.com",
+        "Email": "user59@example.com"
+      },
+      {
+        "Id": "200060",
+        "UserName": "user60@example.com",
+        "Email": "user60@example.com"
+      },
+      {
+        "Id": "200061",
+        "UserName": "user61@example.com",
+        "Email": "user61@example.com"
+      },
+      {
+        "Id": "200062",
+        "UserName": "user62@example.com",
+        "Email": "user62@example.com"
+      },
+      {
+        "Id": "200063",
+        "UserName": "user63@example.com",
+        "Email": "user63@example.com"
+      },
+      {
+        "Id": "200064",
+        "UserName": "user64@example.com",
+        "Email": "user64@example.com"
+      },
+      {
+        "Id": "200065",
+        "UserName": "user65@example.com",
+        "Email": "user65@example.com"
+      },
+      {
+        "Id": "200066",
+        "UserName": "user66@example.com",
+        "Email": "user66@example.com"
+      },
+      {
+        "Id": "200067",
+        "UserName": "user67@example.com",
+        "Email": "user67@example.com"
+      },
+      {
+        "Id": "200068",
+        "UserName": "user68@example.com",
+        "Email": "user68@example.com"
+      },
+      {
+        "Id": "200069",
+        "UserName": "user69@example.com",
+        "Email": "user69@example.com"
+      },
+      {
+        "Id": "200070",
+        "UserName": "user70@example.com",
+        "Email": "user70@example.com"
+      },
+      {
+        "Id": "200071",
+        "UserName": "user71@example.com",
+        "Email": "user71@example.com"
+      },
+      {
+        "Id": "200072",
+        "UserName": "user72@example.com",
+        "Email": "user72@example.com"
+      },
+      {
+        "Id": "200073",
+        "UserName": "user73@example.com",
+        "Email": "user73@example.com"
+      },
+      {
+        "Id": "200074",
+        "UserName": "user74@example.com",
+        "Email": "user74@example.com"
+      },
+      {
+        "Id": "200075",
+        "UserName": "user75@example.com",
+        "Email": "user75@example.com"
+      },
+      {
+        "Id": "200076",
+        "UserName": "user76@example.com",
+        "Email": "user76@example.com"
+      },
+      {
+        "Id": "200077",
+        "UserName": "user77@example.com",
+        "Email": "user77@example.com"
+      },
+      {
+        "Id": "200078",
+        "UserName": "user78@example.com",
+        "Email": "user78@example.com"
+      },
+      {
+        "Id": "200079",
+        "UserName": "user79@example.com",
+        "Email": "user79@example.com"
+      },
+      {
+        "Id": "200080",
+        "UserName": "user80@example.com",
+        "Email": "user80@example.com"
+      }
+    ],
+
+
+
+
+
+
+
+    "Students": [
+      {
+        "StudentId": 1,
+        "Name": "Mohammad Ali Hassan",
+        "Gpa": 3.5,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200001"
+      },
+      {
+        "StudentId": 2,
+        "Name": "Fatima Nabil Ibrahim",
+        "Gpa": 3.7,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200002"
+      },
+      {
+        "StudentId": 3,
+        "Name": "Ali Hassan Mahmoud",
+        "Gpa": 3.9,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200003"
+      },
+      {
+        "StudentId": 4,
+        "Name": "Sara Mohammad Khalid",
+        "Gpa": 3.3,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200004"
+      },
+      {
+        "StudentId": 5,
+        "Name": "Omar Ahmed Gaber",
+        "Gpa": 3.6,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200005"
+      },
+      {
+        "StudentId": 6,
+        "Name": "Amina Nasser Ali",
+        "Gpa": 3.8,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200006"
+      },
+      {
+        "StudentId": 7,
+        "Name": "Youssef Karim Mohamed",
+        "Gpa": 3.5,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200007"
+      },
+      {
+        "StudentId": 8,
+        "Name": "Layla Tariq Abdullah",
+        "Gpa": 3.7,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200008"
+      },
+      {
+        "StudentId": 9,
+        "Name": "Hassan Ali Youssef",
+        "Gpa": 3.4,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200009"
+      },
+      {
+        "StudentId": 10,
+        "Name": "Nadia Ibrahim Saleh",
+        "Gpa": 3.9,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200010"
+      },
+      {
+        "StudentId": 11,
+        "Name": "Khalid Mahmoud Hassan",
+        "Gpa": 3.1,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200011"
+      },
+      {
+        "StudentId": 12,
+        "Name": "Rana Ahmed Omar",
+        "Gpa": 2.8,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200012"
+      },
+      {
+        "StudentId": 13,
+        "Name": "Tariq Nour Khalid",
+        "Gpa": 3.5,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200013"
+      },
+      {
+        "StudentId": 14,
+        "Name": "Mona Nasser Ahmed",
+        "Gpa": 3.7,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200014"
+      },
+      {
+        "StudentId": 15,
+        "Name": "Fadi Youssef Karim",
+        "Gpa": 3.4,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200015"
+      },
+      {
+        "StudentId": 16,
+        "Name": "Hana Samir Ali",
+        "Gpa": 3.9,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200016"
+      },
+      {
+        "StudentId": 17,
+        "Name": "Sami Hassan Omar",
+        "Gpa": 3.6,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200017"
+      },
+      {
+        "StudentId": 18,
+        "Name": "Lina Mohammad Khalid",
+        "Gpa": 3.0,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200018"
+      },
+      {
+        "StudentId": 19,
+        "Name": "Adnan Ahmed Saleh",
+        "Gpa": 3.5,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200019"
+      },
+      {
+        "StudentId": 20,
+        "Name": "Mariam Nasser Ali",
+        "Gpa": 3.7,
+        "Department": "General",
+        "YearInCollege": 1,
+        "UserId": "200020"
+      },
+
+
+
+      {
+        "StudentId": 21,
+        "Name": "Hussein Ali Hassan",
+        "Gpa": 3.4,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200021"
+      },
+      {
+        "StudentId": 22,
+        "Name": "Amal Ysser Ibrahim",
+        "Gpa": 2.9,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200022"
+      },
+      {
+        "StudentId": 23,
+        "Name": "Rami Hassan Mahmoud",
+        "Gpa": 3.3,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200023"
+      },
+      {
+        "StudentId": 24,
+        "Name": "Nada Mohammad Anwar",
+        "Gpa": 3.2,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200024"
+      },
+      {
+        "StudentId": 25,
+        "Name": "Saad Ahmed Salah",
+        "Gpa": 3.5,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200025"
+      },
+      {
+        "StudentId": 26,
+        "Name": "Khadija Rami Ali",
+        "Gpa": 3.7,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200026"
+      },
+      {
+        "StudentId": 27,
+        "Name": "Mahmoud Karim Mohamed",
+        "Gpa": 3.3,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200027"
+      },
+      {
+        "StudentId": 28,
+        "Name": "Noura Tariq Amr",
+        "Gpa": 3.1,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200028"
+      },
+      {
+        "StudentId": 29,
+        "Name": "Ibrahim Ali Youssef",
+        "Gpa": 3.4,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200029"
+      },
+      {
+        "StudentId": 30,
+        "Name": "Laila Ahmed Saleh",
+        "Gpa": 3.9,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200030"
+      },
+      {
+        "StudentId": 31,
+        "Name": "Walid Yassin Hassan",
+        "Gpa": 3.6,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200031"
+      },
+      {
+        "StudentId": 32,
+        "Name": "Tasnim Youssef Omar",
+        "Gpa": 3.7,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200032"
+      },
+      {
+        "StudentId": 33,
+        "Name": "Jamal Ali Khalid",
+        "Gpa": 3.5,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200033"
+      },
+      {
+        "StudentId": 34,
+        "Name": "Aisha Nasser Ahmed",
+        "Gpa": 3.6,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200034"
+      },
+      {
+        "StudentId": 35,
+        "Name": "Bashir Youssef Karim",
+        "Gpa": 3.4,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200035"
+      },
+      {
+        "StudentId": 36,
+        "Name": "Yara Tariq Mostafa",
+        "Gpa": 3.9,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200036"
+      },
+      {
+        "StudentId": 37,
+        "Name": "Zainab Hassan Mokhtar",
+        "Gpa": 3.6,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200037"
+      },
+      {
+        "StudentId": 38,
+        "Name": "Samir Basil Khalid",
+        "Gpa": 3.8,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200038"
+      },
+      {
+        "StudentId": 39,
+        "Name": "Salma Abdelrahman Salah",
+        "Gpa": 3.5,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200039"
+      },
+      {
+        "StudentId": 40,
+        "Name": "Hadi Ramez Ali",
+        "Gpa": 2.8,
+        "Department": "General",
+        "YearInCollege": 2,
+        "UserId": "200040"
+      },
+
+
+
+      {
+        "StudentId": 41,
+        "Name": "Ali Ibrahim Mahmoud",
+        "Gpa": 3.5,
+        "Department": "CS",
+        "YearInCollege": 3,
+        "UserId": "200041"
+      },
+      {
+        "StudentId": 42,
+        "Name": "Sara Karim Khalid",
+        "Gpa": 3.3,
+        "Department": "CS",
+        "YearInCollege": 3,
+        "UserId": "200042"
+      },
+      {
+        "StudentId": 43,
+        "Name": "Omar Ali Salah",
+        "Gpa": 3.6,
+        "Department": "CS",
+        "YearInCollege": 3,
+        "UserId": "200043"
+      },
+      {
+        "StudentId": 44,
+        "Name": "Amina Hassan Ali",
+        "Gpa": 3.8,
+        "Department": "CS",
+        "YearInCollege": 3,
+        "UserId": "200044"
+      },
+      {
+        "StudentId": 45,
+        "Name": "Youssef Nasser Hamed",
+        "Gpa": 3.5,
+        "Department": "CS",
+        "YearInCollege": 3,
+        "UserId": "200045"
+      },
+
+      {
+        "StudentId": 46,
+        "Name": "Layla Salem Karim",
+        "Gpa": 2.7,
+        "Department": "IT",
+        "YearInCollege": 3,
+        "UserId": "200046"
+      },
+      {
+        "StudentId": 47,
+        "Name": "Hassan Yasser Youssef",
+        "Gpa": 2.6,
+        "Department": "IT",
+        "YearInCollege": 3,
+        "UserId": "200047"
+      },
+      {
+        "StudentId": 48,
+        "Name": "Nora Ali Sameh",
+        "Gpa": 3.1,
+        "Department": "IT",
+        "YearInCollege": 3,
+        "UserId": "200048"
+      },
+      {
+        "StudentId": 49,
+        "Name": "Khalid Nageh Saleh",
+        "Gpa": 3.4,
+        "Department": "IT",
+        "YearInCollege": 3,
+        "UserId": "200049"
+      },
+      {
+        "StudentId": 50,
+        "Name": "Rana Saad Ali",
+        "Gpa": 3.0,
+        "Department": "IT",
+        "YearInCollege": 3,
+        "UserId": "200050"
+      },
+
+      {
+        "StudentId": 51,
+        "Name": "Dalia Ahmed Mahmoud",
+        "Gpa": 3.5,
+        "Department": "IS",
+        "YearInCollege": 3,
+        "UserId": "200051"
+      },
+      {
+        "StudentId": 52,
+        "Name": "Maria Hassan Tarek",
+        "Gpa": 3.3,
+        "Department": "IS",
+        "YearInCollege": 3,
+        "UserId": "200052"
+      },
+      {
+        "StudentId": 53,
+        "Name": "Fadi Nasser Ahmed",
+        "Gpa": 3.4,
+        "Department": "IS",
+        "YearInCollege": 3,
+        "UserId": "200053"
+      },
+      {
+        "StudentId": 54,
+        "Name": "Hana Ali Saleh",
+        "Gpa": 3.7,
+        "Department": "IS",
+        "YearInCollege": 3,
+        "UserId": "200054"
+      },
+      {
+        "StudentId": 55,
+        "Name": "Sami Karim Omar",
+        "Gpa": 3.1,
+        "Department": "IS",
+        "YearInCollege": 3,
+        "UserId": "200055"
+      },
+
+      {
+        "StudentId": 56,
+        "Name": "Lina Ahmed Khalid",
+        "Gpa": 3.2,
+        "Department": "MM",
+        "YearInCollege": 3,
+        "UserId": "200056"
+      },
+      {
+        "StudentId": 57,
+        "Name": "Adnan Hassan Saleh",
+        "Gpa": 3.5,
+        "Department": "MM",
+        "YearInCollege": 3,
+        "UserId": "200057"
+      },
+      {
+        "StudentId": 58,
+        "Name": "Mariam Nasser Mahmoud",
+        "Gpa": 3.7,
+        "Department": "MM",
+        "YearInCollege": 3,
+        "UserId": "200058"
+      },
+      {
+        "StudentId": 59,
+        "Name": "Ali Ibrahim Ramadan",
+        "Gpa": 3.0,
+        "Department": "MM",
+        "YearInCollege": 3,
+        "UserId": "200059"
+      },
+      {
+        "StudentId": 60,
+        "Name": "Sara Ragab Samir",
+        "Gpa": 2.9,
+        "Department": "MM",
+        "YearInCollege": 3,
+        "UserId": "200060"
+      },
+
+
+
+      {
+        "StudentId": 61,
+        "Name": "Zaid Hassan Fadel",
+        "Gpa": 2.5,
+        "Department": "CS",
+        "YearInCollege": 4,
+        "UserId": "200061"
+      },
+      {
+        "StudentId": 62,
+        "Name": "Bilal Omar Jafar",
+        "Gpa": 3.4,
+        "Department": "CS",
+        "YearInCollege": 4,
+        "UserId": "200062"
+      },
+      {
+        "StudentId": 63,
+        "Name": "Rami Nasser Hakim",
+        "Gpa": 3.3,
+        "Department": "CS",
+        "YearInCollege": 4,
+        "UserId": "200063"
+      },
+      {
+        "StudentId": 64,
+        "Name": "Samir Tariq Ibrahim",
+        "Gpa": 3.0,
+        "Department": "CS",
+        "YearInCollege": 4,
+        "UserId": "200064"
+      },
+      {
+        "StudentId": 65,
+        "Name": "Hamza Ali Farid",
+        "Gpa": 3.1,
+        "Department": "CS",
+        "YearInCollege": 4,
+        "UserId": "200065"
+      },
+
+      {
+        "StudentId": 66,
+        "Name": "Nadeem Khalid Rafiq",
+        "Gpa": 3.5,
+        "Department": "IT",
+        "YearInCollege": 4,
+        "UserId": "200066"
+      },
+      {
+        "StudentId": 67,
+        "Name": "Imran Youssef Sami",
+        "Gpa": 3.7,
+        "Department": "IT",
+        "YearInCollege": 4,
+        "UserId": "200067"
+      },
+      {
+        "StudentId": 68,
+        "Name": "Lamia Tarik Nabil",
+        "Gpa": 3.9,
+        "Department": "IT",
+        "YearInCollege": 4,
+        "UserId": "200068"
+      },
+      {
+        "StudentId": 69,
+        "Name": "Soha Yehia Ali",
+        "Gpa": 3.6,
+        "Department": "IT",
+        "YearInCollege": 4,
+        "UserId": "200069"
+      },
+      {
+        "StudentId": 70,
+        "Name": "Darine Emam Ali",
+        "Gpa": 2.9,
+        "Department": "IT",
+        "YearInCollege": 4,
+        "UserId": "200070"
+      },
+
+      {
+        "StudentId": 71,
+        "Name": "Bassam Ahmad Zahir",
+        "Gpa": 3.0,
+        "Department": "IS",
+        "YearInCollege": 4,
+        "UserId": "200071"
+      },
+      {
+        "StudentId": 72,
+        "Name": "Karim Saleh Jamil",
+        "Gpa": 3.4,
+        "Department": "IS",
+        "YearInCollege": 4,
+        "UserId": "200072"
+      },
+      {
+        "StudentId": 73,
+        "Name": "Fadi Nader Mina",
+        "Gpa": 3.2,
+        "Department": "IS",
+        "YearInCollege": 4,
+        "UserId": "200073"
+      },
+      {
+        "StudentId": 74,
+        "Name": "Rinad Hassan Mustafa",
+        "Gpa": 3.1,
+        "Department": "IS",
+        "YearInCollege": 4,
+        "UserId": "200074"
+      },
+      {
+        "StudentId": 75,
+        "Name": "Habiba Ayman Ali",
+        "Gpa": 3.8,
+        "Department": "IS",
+        "YearInCollege": 4,
+        "UserId": "200075"
+      },
+
+      {
+        "StudentId": 76,
+        "Name": "Ola Mahmoud Saber",
+        "Gpa": 2.7,
+        "Department": "MM",
+        "YearInCollege": 4,
+        "UserId": "200076"
+      },
+      {
+        "StudentId": 77,
+        "Name": "Yara Yasser Rady",
+        "Gpa": 3.3,
+        "Department": "MM",
+        "YearInCollege": 4,
+        "UserId": "200077"
+      },
+      {
+        "StudentId": 78,
+        "Name": "Tarek Ahmed Kamel",
+        "Gpa": 2.8,
+        "Department": "MM",
+        "YearInCollege": 4,
+        "UserId": "200078"
+      },
+      {
+        "StudentId": 79,
+        "Name": "Omar Hisham Salem",
+        "Gpa": 3.7,
+        "Department": "MM",
+        "YearInCollege": 4,
+        "UserId": "200079"
+      },
+      {
+        "StudentId": 80,
+        "Name": "Samar Ali Atef",
+        "Gpa": 3.9,
+        "Department": "MM",
+        "YearInCollege": 4,
+        "UserId": "200080"
+      }
+
+
+     
+
+    ],
+
+
+
+
+
+
+
+
+  "Courses": [
+    {
+      "Id": 1,
+      "Name": "Mathematics ||",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 2,
+      "Name": "Digital Logic and Design",
+      "CreditHours": 2,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 3,
+      "Name": "Computers and Ethics",
+      "CreditHours": 1,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 4,
+      "Name": "English Language ||",
+      "CreditHours": 2,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 5,
+      "Name": "Foundation of Information System",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 6,
+      "Name": "Programming Fundamentals",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 7,
+      "Name": "Interpersonal Communication",
+      "CreditHours": 2,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 8,
+      "Name": "Scientific Thinking",
+      "CreditHours": 1,
+      "DateId": null,
+      "Classroom": null
+    },
+
+
+
+
+
+    {
+      "Id": 9,
+      "Name": "Data Strucure and Algorithms",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 10,
+      "Name": "Operation Research",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 11,
+      "Name": "Computer Architecture",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 12,
+      "Name": "Digital Signal Processing",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 13,
+      "Name": "Technical Writing",
+      "CreditHours": 2,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 14,
+      "Name": "Project Managment",
+      "CreditHours": 2,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 15,
+      "Name": "Probability and Statistics",
+      "CreditHours": 2,
+      "DateId": null,
+      "Classroom": null
+    },
+
+
+
+
+    {
+      "Id": 16,
+      "Name": "Software Development",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 17,
+      "Name": "Operating Systems",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 18,
+      "Name": "Computer Networks",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 19,
+      "Name": "Social Context of Computing",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+
+
+
+    {
+      "Id": 20,
+      "Name": "Artificial Intelligence",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 21,
+      "Name": "Neural Networks",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 22,
+      "Name": "Automata and Language Theory",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+
+
+
+    {
+      "Id": 23,
+      "Name": "Advanced Project Management",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 24,
+      "Name": "E-commerce Technology",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 25,
+      "Name": "Virtual Reality",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+
+
+
+
+    {
+      "Id": 26,
+      "Name": "Data Warehousing",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 27,
+      "Name": "Distributed Database Systems",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 28,
+      "Name": "Geographical Information Systems",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 29,
+      "Name": "Web Programming",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+
+
+
+
+    {
+      "Id": 30,
+      "Name": "Simulation and Modeling",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 31,
+      "Name": "Introduction To Digital Video",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 32,
+      "Name": "Game Programming",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+
+
+
+
+
+
+
+    {
+      "Id": 33,
+      "Name": "Cloud Computing",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 34,
+      "Name": "Advanced Database",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+
+
+
+    {
+      "Id": 35,
+      "Name": "Genetic Algorithms",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 36,
+      "Name": "Knowledge Base System",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 37,
+      "Name": "Introduction to Computer Security",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+
+
+
+
+    {
+      "Id": 38,
+      "Name": "Network Programming",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 39,
+      "Name": "Speech Processing",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 40,
+      "Name": "Human Computer Interaction",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+
+
+
+
+    {
+      "Id": 41,
+      "Name": "Database Administration",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 42,
+      "Name": "Transaction Processing",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 43,
+      "Name": "Web Information Systems",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    },
+
+
+
+
+    {
+      "Id": 44,
+      "Name": "Robotics",
+      "CreditHours": 3,
+      "DateId": null,
+      "Classroom": null
+    }
+
+
+
+
+
+
+
+
+  ],
+
+
+
+
+
+
+  "Enrollments": [
+
+    {
+      "StudentId": 1,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 1,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 1,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 1,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 1,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 1,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 1,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 1,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 2,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 2,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 2,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 2,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 2,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 2,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 2,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 2,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 3,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 3,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 3,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 3,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 3,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 3,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 3,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 3,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 4,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 4,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 4,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 4,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 4,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 4,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 4,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 4,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 5,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 5,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 5,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 5,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 5,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 5,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 5,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 5,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 6,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 6,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 6,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 6,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 6,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 6,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 6,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 6,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 7,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 7,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 7,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 7,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 7,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 7,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 7,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 7,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 8,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 8,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 8,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 8,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 8,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 8,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 8,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 8,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 9,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 9,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 9,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 9,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 9,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 9,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 9,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 9,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 10,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 10,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 10,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 10,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 10,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 10,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 10,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 10,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 11,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 11,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 11,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 11,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 11,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 11,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 11,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 11,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 12,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 12,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 12,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 12,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 12,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 12,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 12,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 12,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 13,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 13,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 13,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 13,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 13,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 13,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 13,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 13,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 14,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 14,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 14,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 14,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 14,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 14,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 14,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 14,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 15,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 15,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 15,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 15,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 15,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 15,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 15,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 15,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 16,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 16,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 16,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 16,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 16,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 16,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 16,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 16,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 17,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 17,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 17,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 17,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 17,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 17,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 17,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 17,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 18,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 18,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 18,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 18,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 18,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 18,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 18,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 18,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 19,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 19,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 19,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 19,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 19,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 19,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 19,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 19,
+      "CourseId": 8
+    },
+
+
+
+
+    {
+      "StudentId": 20,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 20,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 20,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 20,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 20,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 20,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 20,
+      "CourseId": 7
+    },
+    {
+      "StudentId": 20,
+      "CourseId": 8
+    },
+
+
+
+
+
+
+
+    {
+      "StudentId": 21,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 21,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 21,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 21,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 21,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 21,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 21,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 22,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 22,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 22,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 22,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 22,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 22,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 22,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 23,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 23,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 23,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 23,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 23,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 23,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 23,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 24,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 24,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 24,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 24,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 24,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 24,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 24,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 25,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 25,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 25,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 25,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 25,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 25,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 25,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 26,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 26,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 26,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 26,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 26,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 26,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 26,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 27,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 27,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 27,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 27,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 27,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 27,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 27,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 28,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 28,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 28,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 28,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 28,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 28,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 28,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 29,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 29,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 29,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 29,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 29,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 29,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 29,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 30,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 30,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 30,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 30,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 30,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 30,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 30,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 31,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 31,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 31,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 31,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 31,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 31,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 31,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 32,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 32,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 32,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 32,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 32,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 32,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 32,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 33,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 33,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 33,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 33,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 33,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 33,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 33,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 34,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 34,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 34,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 34,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 34,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 34,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 34,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 35,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 35,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 35,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 35,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 35,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 35,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 35,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 36,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 36,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 36,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 36,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 36,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 36,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 36,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 37,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 37,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 37,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 37,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 37,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 37,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 37,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 38,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 38,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 38,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 38,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 38,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 38,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 38,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 39,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 39,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 39,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 39,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 39,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 39,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 39,
+      "CourseId": 15
+    },
+
+
+
+
+    {
+      "StudentId": 40,
+      "CourseId": 9
+    },
+    {
+      "StudentId": 40,
+      "CourseId": 10
+    },
+    {
+      "StudentId": 40,
+      "CourseId": 11
+    },
+    {
+      "StudentId": 40,
+      "CourseId": 12
+    },
+    {
+      "StudentId": 40,
+      "CourseId": 13
+    },
+    {
+      "StudentId": 40,
+      "CourseId": 14
+    },
+    {
+      "StudentId": 40,
+      "CourseId": 15
+    },
+
+
+
+
+
+
+
+    {
+      "StudentId": 41,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 41,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 41,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 41,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 41,
+      "CourseId": 20
+    },
+    {
+      "StudentId": 41,
+      "CourseId": 21
+    },
+    {
+      "StudentId": 41,
+      "CourseId": 22
+    },
+
+
+
+
+    {
+      "StudentId": 42,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 42,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 42,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 42,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 42,
+      "CourseId": 20
+    },
+    {
+      "StudentId": 42,
+      "CourseId": 21
+    },
+    {
+      "StudentId": 42,
+      "CourseId": 22
+    },
+
+
+
+
+    {
+      "StudentId": 43,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 43,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 43,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 43,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 43,
+      "CourseId": 20
+    },
+    {
+      "StudentId": 43,
+      "CourseId": 21
+    },
+    {
+      "StudentId": 43,
+      "CourseId": 22
+    },
+
+
+
+
+    {
+      "StudentId": 44,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 44,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 44,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 44,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 44,
+      "CourseId": 20
+    },
+    {
+      "StudentId": 44,
+      "CourseId": 21
+    },
+    {
+      "StudentId": 44,
+      "CourseId": 22
+    },
+
+
+
+
+    {
+      "StudentId": 45,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 45,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 45,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 45,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 45,
+      "CourseId": 20
+    },
+    {
+      "StudentId": 45,
+      "CourseId": 21
+    },
+    {
+      "StudentId": 45,
+      "CourseId": 22
+    },
+
+
+
+
+    {
+      "StudentId": 46,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 46,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 46,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 46,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 46,
+      "CourseId": 23
+    },
+    {
+      "StudentId": 46,
+      "CourseId": 24
+    },
+    {
+      "StudentId": 46,
+      "CourseId": 25
+    },
+
+
+
+
+    {
+      "StudentId": 47,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 47,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 47,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 47,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 47,
+      "CourseId": 23
+    },
+    {
+      "StudentId": 47,
+      "CourseId": 24
+    },
+    {
+      "StudentId": 47,
+      "CourseId": 25
+    },
+
+
+
+
+    {
+      "StudentId": 48,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 48,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 48,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 48,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 48,
+      "CourseId": 23
+    },
+    {
+      "StudentId": 48,
+      "CourseId": 24
+    },
+    {
+      "StudentId": 48,
+      "CourseId": 25
+    },
+
+
+
+
+    {
+      "StudentId": 49,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 49,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 49,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 49,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 49,
+      "CourseId": 23
+    },
+    {
+      "StudentId": 49,
+      "CourseId": 24
+    },
+    {
+      "StudentId": 49,
+      "CourseId": 25
+    },
+
+
+
+
+    {
+      "StudentId": 50,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 50,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 50,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 50,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 50,
+      "CourseId": 23
+    },
+    {
+      "StudentId": 50,
+      "CourseId": 24
+    },
+    {
+      "StudentId": 50,
+      "CourseId": 25
+    },
+
+
+
+
+    {
+      "StudentId": 51,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 51,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 51,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 51,
+      "CourseId": 26
+    },
+    {
+      "StudentId": 51,
+      "CourseId": 27
+    },
+    {
+      "StudentId": 51,
+      "CourseId": 28
+    },
+    {
+      "StudentId": 51,
+      "CourseId": 29
+    },
+
+
+
+
+    {
+      "StudentId": 52,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 52,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 52,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 52,
+      "CourseId": 26
+    },
+    {
+      "StudentId": 52,
+      "CourseId": 27
+    },
+    {
+      "StudentId": 52,
+      "CourseId": 28
+    },
+    {
+      "StudentId": 52,
+      "CourseId": 29
+    },
+
+
+
+
+    {
+      "StudentId": 53,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 53,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 53,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 53,
+      "CourseId": 26
+    },
+    {
+      "StudentId": 53,
+      "CourseId": 27
+    },
+    {
+      "StudentId": 53,
+      "CourseId": 28
+    },
+    {
+      "StudentId": 53,
+      "CourseId": 29
+    },
+
+
+
+
+    {
+      "StudentId": 54,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 54,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 54,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 54,
+      "CourseId": 26
+    },
+    {
+      "StudentId": 54,
+      "CourseId": 27
+    },
+    {
+      "StudentId": 54,
+      "CourseId": 28
+    },
+    {
+      "StudentId": 54,
+      "CourseId": 29
+    },
+
+
+
+
+    {
+      "StudentId": 55,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 55,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 55,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 55,
+      "CourseId": 26
+    },
+    {
+      "StudentId": 55,
+      "CourseId": 27
+    },
+    {
+      "StudentId": 55,
+      "CourseId": 28
+    },
+    {
+      "StudentId": 55,
+      "CourseId": 29
+    },
+
+
+
+
+    {
+      "StudentId": 56,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 56,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 56,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 56,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 56,
+      "CourseId": 30
+    },
+    {
+      "StudentId": 56,
+      "CourseId": 31
+    },
+    {
+      "StudentId": 56,
+      "CourseId": 32
+    },
+
+
+
+
+    {
+      "StudentId": 57,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 57,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 57,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 57,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 57,
+      "CourseId": 30
+    },
+    {
+      "StudentId": 57,
+      "CourseId": 31
+    },
+    {
+      "StudentId": 57,
+      "CourseId": 32
+    },
+
+
+
+
+    {
+      "StudentId": 58,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 58,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 58,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 58,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 58,
+      "CourseId": 30
+    },
+    {
+      "StudentId": 58,
+      "CourseId": 31
+    },
+    {
+      "StudentId": 58,
+      "CourseId": 32
+    },
+
+
+
+
+    {
+      "StudentId": 59,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 59,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 59,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 59,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 59,
+      "CourseId": 30
+    },
+    {
+      "StudentId": 59,
+      "CourseId": 31
+    },
+    {
+      "StudentId": 59,
+      "CourseId": 32
+    },
+
+
+
+
+    {
+      "StudentId": 60,
+      "CourseId": 16
+    },
+    {
+      "StudentId": 60,
+      "CourseId": 17
+    },
+    {
+      "StudentId": 60,
+      "CourseId": 18
+    },
+    {
+      "StudentId": 60,
+      "CourseId": 19
+    },
+    {
+      "StudentId": 60,
+      "CourseId": 30
+    },
+    {
+      "StudentId": 60,
+      "CourseId": 31
+    },
+    {
+      "StudentId": 60,
+      "CourseId": 32
+    },
+
+
+
+
+
+
+
+    {
+      "StudentId": 61,
+      "CourseId": 33
+    },
+    {
+      "StudentId": 61,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 61,
+      "CourseId": 35
+    },
+    {
+      "StudentId": 61,
+      "CourseId": 36
+    },
+    {
+      "StudentId": 61,
+      "CourseId": 37
+    },
+
+
+
+
+    {
+      "StudentId": 62,
+      "CourseId": 33
+    },
+    {
+      "StudentId": 62,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 62,
+      "CourseId": 35
+    },
+    {
+      "StudentId": 62,
+      "CourseId": 36
+    },
+    {
+      "StudentId": 62,
+      "CourseId": 37
+    },
+
+
+
+
+    {
+      "StudentId": 63,
+      "CourseId": 33
+    },
+    {
+      "StudentId": 63,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 63,
+      "CourseId": 35
+    },
+    {
+      "StudentId": 63,
+      "CourseId": 36
+    },
+    {
+      "StudentId": 63,
+      "CourseId": 37
+    },
+
+
+
+
+    {
+      "StudentId": 64,
+      "CourseId": 33
+    },
+    {
+      "StudentId": 64,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 64,
+      "CourseId": 35
+    },
+    {
+      "StudentId": 64,
+      "CourseId": 36
+    },
+    {
+      "StudentId": 64,
+      "CourseId": 37
+    },
+
+
+
+
+    {
+      "StudentId": 65,
+      "CourseId": 33
+    },
+    {
+      "StudentId": 65,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 65,
+      "CourseId": 35
+    },
+    {
+      "StudentId": 65,
+      "CourseId": 36
+    },
+    {
+      "StudentId": 65,
+      "CourseId": 37
+    },
+
+
+
+
+    {
+      "StudentId": 66,
+      "CourseId": 33
+    },
+    {
+      "StudentId": 66,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 66,
+      "CourseId": 38
+    },
+    {
+      "StudentId": 66,
+      "CourseId": 39
+    },
+    {
+      "StudentId": 66,
+      "CourseId": 40
+    },
+
+
+
+
+    {
+      "StudentId": 67,
+      "CourseId": 33
+    },
+    {
+      "StudentId": 67,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 67,
+      "CourseId": 38
+    },
+    {
+      "StudentId": 67,
+      "CourseId": 39
+    },
+    {
+      "StudentId": 67,
+      "CourseId": 40
+    },
+
+
+
+
+    {
+      "StudentId": 68,
+      "CourseId": 33
+    },
+    {
+      "StudentId": 68,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 68,
+      "CourseId": 38
+    },
+    {
+      "StudentId": 68,
+      "CourseId": 39
+    },
+    {
+      "StudentId": 68,
+      "CourseId": 40
+    },
+
+
+
+
+    {
+      "StudentId": 69,
+      "CourseId": 33
+    },
+    {
+      "StudentId": 69,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 69,
+      "CourseId": 38
+    },
+    {
+      "StudentId": 69,
+      "CourseId": 39
+    },
+    {
+      "StudentId": 69,
+      "CourseId": 40
+    },
+
+
+
+
+    {
+      "StudentId": 70,
+      "CourseId": 33
+    },
+    {
+      "StudentId": 70,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 70,
+      "CourseId": 38
+    },
+    {
+      "StudentId": 70,
+      "CourseId": 39
+    },
+    {
+      "StudentId": 70,
+      "CourseId": 40
+    },
+
+
+
+
+    {
+      "StudentId": 71,
+      "CourseId": 23
+    },
+    {
+      "StudentId": 71,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 71,
+      "CourseId": 41
+    },
+    {
+      "StudentId": 71,
+      "CourseId": 42
+    },
+    {
+      "StudentId": 71,
+      "CourseId": 43
+    },
+
+
+
+
+    {
+      "StudentId": 72,
+      "CourseId": 23
+    },
+    {
+      "StudentId": 72,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 72,
+      "CourseId": 41
+    },
+    {
+      "StudentId": 72,
+      "CourseId": 42
+    },
+    {
+      "StudentId": 72,
+      "CourseId": 43
+    },
+
+
+
+
+    {
+      "StudentId": 73,
+      "CourseId": 23
+    },
+    {
+      "StudentId": 73,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 73,
+      "CourseId": 41
+    },
+    {
+      "StudentId": 73,
+      "CourseId": 42
+    },
+    {
+      "StudentId": 73,
+      "CourseId": 43
+    },
+
+
+
+
+    {
+      "StudentId": 74,
+      "CourseId": 23
+    },
+    {
+      "StudentId": 74,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 74,
+      "CourseId": 41
+    },
+    {
+      "StudentId": 74,
+      "CourseId": 42
+    },
+    {
+      "StudentId": 74,
+      "CourseId": 43
+    },
+
+
+
+
+    {
+      "StudentId": 75,
+      "CourseId": 23
+    },
+    {
+      "StudentId": 75,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 75,
+      "CourseId": 41
+    },
+    {
+      "StudentId": 75,
+      "CourseId": 42
+    },
+    {
+      "StudentId": 75,
+      "CourseId": 43
+    },
+
+
+
+
+    {
+      "StudentId": 76,
+      "CourseId": 25
+    },
+    {
+      "StudentId": 76,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 76,
+      "CourseId": 37
+    },
+    {
+      "StudentId": 76,
+      "CourseId": 40
+    },
+    {
+      "StudentId": 76,
+      "CourseId": 44
+    },
+
+
+
+
+    {
+      "StudentId": 77,
+      "CourseId": 25
+    },
+    {
+      "StudentId": 77,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 77,
+      "CourseId": 37
+    },
+    {
+      "StudentId": 77,
+      "CourseId": 40
+    },
+    {
+      "StudentId": 77,
+      "CourseId": 44
+    },
+
+
+
+
+    {
+      "StudentId": 78,
+      "CourseId": 25
+    },
+    {
+      "StudentId": 78,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 78,
+      "CourseId": 37
+    },
+    {
+      "StudentId": 78,
+      "CourseId": 40
+    },
+    {
+      "StudentId": 78,
+      "CourseId": 44
+    },
+
+
+
+
+    {
+      "StudentId": 79,
+      "CourseId": 25
+    },
+    {
+      "StudentId": 79,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 79,
+      "CourseId": 37
+    },
+    {
+      "StudentId": 79,
+      "CourseId": 40
+    },
+    {
+      "StudentId": 79,
+      "CourseId": 44
+    },
+
+
+
+
+    {
+      "StudentId": 80,
+      "CourseId": 25
+    },
+    {
+      "StudentId": 80,
+      "CourseId": 34
+    },
+    {
+      "StudentId": 80,
+      "CourseId": 37
+    },
+    {
+      "StudentId": 80,
+      "CourseId": 40
+    },
+    {
+      "StudentId": 80,
+      "CourseId": 44
+    }
+
+
+
+
+
+
+
+
+
+
+  ]
+
+}

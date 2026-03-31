@@ -1,0 +1,169 @@
+{
+  "Users": [
+    {
+      "Id": "200018",
+      "UserName": "user1@example.com",
+      "Email": "user1@example.com"
+    },
+    {
+      "Id": "200019",
+      "UserName": "user2@example.com",
+      "Email": "user2@example.com"
+    },
+    {
+      "Id": "200020",
+      "UserName": "user3@example.com",
+      "Email": "user3@example.com"
+    },
+    {
+      "Id": "200021",
+      "UserName": "user4@example.com",
+      "Email": "user4@example.com"
+    }
+  ],
+
+
+  "Students": [
+    {
+      "StudentId": 1,
+      "Name": "John Doe",
+      "Gpa": 3.5,
+      "Department": "IT",
+      "YearInCollege": 3,
+      "UserId": "200018"
+    },
+    {
+      "StudentId": 2,
+      "Name": "Jane Smith",
+      "Gpa": 3.7,
+      "Department": "IT",
+      "YearInCollege": 3,
+      "UserId": "200019"
+    },
+    {
+      "StudentId": 3,
+      "Name": "Alice Johnson",
+      "Gpa": 3.9,
+      "Department": "IT",
+      "YearInCollege": 3,
+      "UserId": "200020"
+    },
+    {
+      "StudentId": 4,
+      "Name": "Son Hwang",
+      "Gpa": 3.3,
+      "Department": "IT",
+      "YearInCollege": 3,
+      "UserId": "200021"
+    }
+  ],
+
+
+  "Courses": [
+    {
+      "Id": 1,
+      "Name": "Math",
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 2,
+      "Name": "Physics",
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 3,
+      "Name": "Chemistry",
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 4,
+      "Name": "History",
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 5,
+      "Name": "Literature",
+      "DateId": null,
+      "Classroom": null
+    },
+    {
+      "Id": 6,
+      "Name": "Geography",
+      "DateId": null,
+      "Classroom": null
+    }
+  ],
+
+
+  "Enrollments": [
+    {
+      "StudentId": 1,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 1,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 1,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 1,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 2,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 2,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 2,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 2,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 3,
+      "CourseId": 1
+    },
+    {
+      "StudentId": 3,
+      "CourseId": 6
+    },
+    {
+      "StudentId": 3,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 3,
+      "CourseId": 4
+    },
+    {
+      "StudentId": 4,
+      "CourseId": 2
+    },
+    {
+      "StudentId": 4,
+      "CourseId": 3
+    },
+    {
+      "StudentId": 4,
+      "CourseId": 5
+    },
+    {
+      "StudentId": 4,
+      "CourseId": 1
+    }
+  ]
+
+}
